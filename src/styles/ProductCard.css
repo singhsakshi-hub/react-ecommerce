@@ -1,0 +1,39 @@
+.product-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1rem;
+    text-align: center;
+}
+
+.product-card img {
+    width: 300px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.product-card button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #0077ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.view-details {
+    display: inline-block;
+    margin-top: 8px;
+    color: #0077ff;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .view-details:hover {
+    text-decoration: underline;
+  }
+
+  .view-details:hover {
+    text-decoration: underline;
+  }
+  

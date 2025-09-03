@@ -1,0 +1,71 @@
+.home {
+    text-align: center;
+    padding: 2rem;
+}
+
+.hero {
+    background: linear-gradient(135deg, #0077ff, #00c6ff);
+    color: white;
+    padding: 5rem 2rem;
+    border-radius: 12px;
+    margin-bottom: 3rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.shop-now-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: white;
+    color: #0077ff;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.shop-now-btn:hover {
+    background: #f1f1f1;
+}
+
+.featured {
+    margin-top: 2rem;
+}
+
+.featured h2 {
+    margin-bottom: 2rem;
+    color: #0077ff;
+    font-weight: bold;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.featured-card {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.featured-card:hover {
+    transform: translateY(-5px);
+}
+
+.featured-card img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}

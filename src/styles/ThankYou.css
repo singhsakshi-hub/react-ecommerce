@@ -1,0 +1,36 @@
+.thankyou-container {
+    max-width: 600px;
+    margin: 4rem auto;
+    padding: 3rem;
+    text-align: center;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+  
+  .thankyou-container h1 {
+    color: #28a745;
+    margin-bottom: 1rem;
+  }
+  
+  .thankyou-container p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 2rem;
+  }
+  
+  .thankyou-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #0077ff;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+  }
+  
+  .thankyou-btn:hover {
+    background: #005fcc;
+  }
+  
